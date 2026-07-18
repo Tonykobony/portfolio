@@ -1,0 +1,137 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.navigation {
+    border: 3px solid blue;
+    background-color: blueviolet;
+    height: 100px;
+    position: sticky;
+    top: 0;
+    border-radius: 12px;
+}
+.navigation a{
+    text-decoration: none;
+    color: black;
+    font-size: 17px;
+    font-family:Arial, Helvetica, sans-serif;
+    justify-content: space-evenly;
+    float:left;
+    text-align:center;
+    padding:14px 16px;
+
+}
+.navigation a:hover{
+    background-color: red;
+    color:black;
+    cursor: pointer;
+}
+.navigation ul{
+    justify-content:space-evenly;
+    height: 100%;
+    list-style: none;
+    padding: 14px;
+    display:flex;
+}
+
+body {
+    background-image: image(kaka mdogojpeg);
+   border-radius: 50%;
+   background-color: yellow;   
+}
+
+.name{
+position : absolute;
+top: 20%;
+left: 20%;
+transform: translate(-50%, -50%);
+color: red;
+font-size: 20px ;
+}
+.content {
+    position: absolute;
+    top: 30%;
+    left: 40%;
+    transform: translate(-50%, -50%);
+    color: orange;
+    font-size: larger;
+    font: weight 200px; 
+}
+.bt {
+    position: absolute;
+    top: 60%;
+    left: 50%;
+    size:3px;
+    transform: translate(-50%, -50%);
+}
+.nt {
+    position: absolute;
+    top: 70%;
+    left: 50%;
+    size:3px;
+    transform: translate(-50%, -50%);
+}
+ 
+
+.bt:hover{
+    transform:scale3d(1.03);
+    background-color: red;
+    color:black;
+    box-shadow:0 0 25px red;
+}
+.nt:hover{
+    transform:scale3d(1.03);
+    background-color: red;
+    color:black;
+    box-shadow:0 0 25px red;
+
+}
+.site-footer{
+    color:black;
+    text-align:center;
+    padding:30px 20px;
+    margin-top: 50px;
+}
+.social-links{
+    display:flex;
+    justify-content: space-evenly;
+    gap: 2opx;
+    flex-wrap: wrap;
+
+}
+.social-links a{
+    color:darkgreen;
+    text-decoration:none;
+    font-weight:500;
+    transition: color 0.3s;
+    justify-content: space-evenly;
+}
+.social-links a:hover{
+    color:red;
+    text-decoration:underlined;
+}
+.footer-content{
+    top:30%;
+    left:50%;
+    text-align: center;
+    color:black;
+    font-size: larger;
+    font-weight: 600;
+}
+.btn:hover{
+    color:red;
+    cursor:pointer;
+}
+video{
+    max-width: 1200px;
+    margin:auto;
+    background:fixed;
+    border:2px solid #38bdf8;
+    border-radius:15px; /*rounded corners*/
+    box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+    overflow:hidden;/*keeps video inside rounded corners*/;
+    transition:transform 0.3s ease, box-shadow 0.3s ease;
+    top:60%;
+    height: 500px;
+}
